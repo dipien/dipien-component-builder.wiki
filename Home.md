@@ -1,1 +1,1 @@
-[Release Process]
+[[Component Release Process]]
