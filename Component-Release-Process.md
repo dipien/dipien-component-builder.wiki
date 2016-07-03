@@ -18,14 +18,14 @@ Install the Github Changelog Generator
 
 Merge the _master_ branch to the _staging_ branch
 
-On the master branch, increment the version on:
+On the master branch, increment the version executing one of the following commands:
 
-    build.gradle
+    ./gradlew :incrementMajorVersion
+    ./gradlew :incrementMinorVersion
+    ./gradlew :incrementPatchVersion
 
 Push the changes to master
 
-* git add .
-* git commit -m 'Changed version to vX.X.X'
 * gitPushToMaster
 
 ## Release
