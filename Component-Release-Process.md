@@ -54,16 +54,3 @@ Verify the dependencies on Maven Central
 Merge the _production_ branch to the _staging_ branch
 
 Merge the _staging_ branch to the _master_ branch
-
-Update the [Readme](https://github.com/maxirosson/jdroid/blob/master/README.md)
-
-Update the following Wiki pages
-* [[jdroid Java Features]]
-* [[jdroid Java Web Features]]
-* [[jdroid Android Features]]
-* [[jdroid Scripts Features]]
-* [[jdroid Gradle Plugin Features]]
-
-Tweet about the new release
-
-Add the new version on http://www.safedk.com/
