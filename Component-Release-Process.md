@@ -34,7 +34,7 @@ Merge the _staging_ branch to the _production_ branch
 
 On command line, execute the this command under the jdroid root directory, and follow the instructions on the console
 
-    jdroidRelease
+    jdroidReleaseComponent
 
 Release to Maven Central
 * Go to https://oss.sonatype.org
