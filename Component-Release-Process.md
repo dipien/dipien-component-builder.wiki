@@ -43,10 +43,12 @@ Release to Maven Central
 * Verify the dependencies
 * Check the repository, click on "Close" and then on "Release"
 
+Merge the _production_ branch to the _staging_ branch
+
+Merge the _staging_ branch to the _master_ branch
+
 Verify the dependencies on Maven Central
 * Wait a couple of hours
 * http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22com.jdroidframework%22
 
-Merge the _production_ branch to the _staging_ branch
 
-Merge the _staging_ branch to the _master_ branch
