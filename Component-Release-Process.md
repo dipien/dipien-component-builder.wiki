@@ -27,7 +27,7 @@ On the master branch, increment the version executing one of the following comma
 
 Merge the _staging_ branch to the _production_ branch
 
-On command line, execute the this command under the jdroid root directory, and follow the instructions on the console
+Execute this command under the jdroid root directory
 
     jdroidReleaseComponent
 
