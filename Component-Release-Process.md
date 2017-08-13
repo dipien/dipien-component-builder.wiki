@@ -20,13 +20,8 @@ Merge the _master_ branch to the _staging_ branch
 
 On the master branch, increment the version executing one of the following commands:
 
-    ./gradlew :incrementMajorVersion
-    ./gradlew :incrementMinorVersion
-    ./gradlew :incrementPatchVersion
-
-Push the changes to master
-
-* gitPushToMaster
+    ./gradlew :incrementMajorVersion -PVERSION_INCREMENT_BRANCH=master
+    ./gradlew :incrementMinorVersion -PVERSION_INCREMENT_BRANCH=master
 
 ## Release
 
