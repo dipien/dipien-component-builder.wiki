@@ -3,16 +3,16 @@
 On your ~/.gradle/gradle.properties file add the following lines
 
     JDROID_BUILD_DIRECTORY={THE DIRECTORY WHERE THE BUILD WILL BE GENERATED}
-    JDROID_GITHUB_WRITE_TOKEN={GITHUB OAUTH WRITE TOKEN}
-    JDROID_GITHUB_READ_TOKEN={GITHUB OAUTH READ OKEN}
-    JDROID_GITHUB_EMAIL={YOUR GITHUB ACCOUNT EMAIL}
+    CI_GITHUB_WRITE_TOKEN={GITHUB OAUTH WRITE TOKEN}
+    CI_GITHUB_READ_TOKEN={GITHUB OAUTH READ OKEN}
+    CI_GITHUB_EMAIL={YOUR GITHUB ACCOUNT EMAIL}
 
     alias jdroidReleaseComponent='./gradlew :releaseJdroidComponent --refresh-dependencies --stacktrace'
     alias jdroidGenerateChangelog='github_changelog_generator --no-pull-requests --no-pr-wo-labels --exclude-labels task -t $GIT_HUB_READ_ONLY_TOKEN'
 
 Install the Github Changelog Generator
 
-    sudo gem install github_changelog_generator
+    gem install github_changelog_generator -v 1.13.2
 
 ## Prepare to release
 
