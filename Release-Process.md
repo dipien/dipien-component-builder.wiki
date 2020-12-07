@@ -1,7 +1,7 @@
 ## Initial Setup
 
-https://central.sonatype.org/pages/ossrh-guide.html
-https://central.sonatype.org/pages/working-with-pgp-signatures.html
+* https://central.sonatype.org/pages/ossrh-guide.html
+* https://central.sonatype.org/pages/working-with-pgp-signatures.html
 
 On your ~/.gradle/gradle.properties file add the following lines
 
