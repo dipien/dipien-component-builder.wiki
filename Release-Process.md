@@ -18,14 +18,17 @@ Install the Github Changelog Generator
 
 Merge the _master_ branch to the _production_ branch
 
+On the production branch, execute the following command:
+
+    ./gradlew closeGitHubMilestone createGitHubRelease generateChangelog publish --no-parallel --stacktrace -PSNAPSHOT=false -PLOCAL_UPLOAD=false -PRELEASE_BUILD_TYPE_ENABLED=true -PRELEASE_FAKE_ENABLED=true -PACCEPT_SNAPSHOT_DEPENDENCIES=false -Dorg.gradle.internal.publish.checksums.insecure=true
+
+Merge the _production_ branch to the _master_ branch
+
 On the master branch, increment the version executing one of the following commands:
 
     ./gradlew :incrementMajorVersion -PVERSION_INCREMENT_BRANCH=master
     ./gradlew :incrementMinorVersion -PVERSION_INCREMENT_BRANCH=master
 
-On the production branch, execute the following command:
-
-    ./gradlew closeGitHubMilestone createGitHubRelease generateChangelog publish --no-parallel --stacktrace -PSNAPSHOT=false -PLOCAL_UPLOAD=false -PRELEASE_BUILD_TYPE_ENABLED=true -PRELEASE_FAKE_ENABLED=true -PACCEPT_SNAPSHOT_DEPENDENCIES=false -Dorg.gradle.internal.publish.checksums.insecure=true
 
 Release to Maven Central
 * Go to https://oss.sonatype.org
