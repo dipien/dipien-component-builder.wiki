@@ -10,6 +10,16 @@ On your ~/.gradle/gradle.properties file add the following lines
     GITHUB_USER_EMAIL={YOUR GITHUB ACCOUNT EMAIL}
     GITHUB_USER_NAME={YOUR GIT NAME}
 
+On your ~/.profile, declare the following function:
+
+    dipienReleaseComponent() {
+        curl --request POST \
+     --url https://${CIRCLE_CI_TOKEN}:@circleci.com/api/v2/project/gh/dipien/$1/pipeline \
+     --header 'content-type: application/json' \
+     --data '{"branch":"production","parameters":{"api":true, "release":true}}'
+        echo "https://app.circleci.com/pipelines/github/dipien/$1?branch=production"
+    }
+
 Install the Github Changelog Generator
 
     sudo gem install github_changelog_generator -v 1.13.2
@@ -20,10 +30,7 @@ Merge the _master_ branch to the _production_ branch
 
 Execute the following command:
 
-    curl --request POST \
-     --url https://${CIRCLE_CI_KEY}:@circleci.com/api/v2/project/gh/dipien/${REPO_NAME}/pipeline \
-     --header 'content-type: application/json' \
-     --data '{"branch":"production","parameters":{"api":true, "release":true}}'
+    dipienReleaseComponent ${REPO_NAME}
 
 Merge the _production_ branch to the _master_ branch
 
