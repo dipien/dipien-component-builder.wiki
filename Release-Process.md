@@ -18,6 +18,7 @@ On your ~/.profile, declare the following function:
      --header 'content-type: application/json' \
      --data '{"branch":"production","parameters":{"api":true, "release":true}}'
         echo "https://app.circleci.com/pipelines/github/dipien/$1?branch=production"
+        echo "https://repo.maven.apache.org/maven2/com/dipien/"
     }
 
 Install the Github Changelog Generator
